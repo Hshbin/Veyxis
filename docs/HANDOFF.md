@@ -85,3 +85,28 @@ On a macOS Apple Silicon environment with Rust stable, run `cargo fmt --check`, 
 ### Exact next action
 
 Push the initial public repository, inspect the macOS CI result, fix any platform-specific compile failures, then run `docs/PHASE1_MACOS_CHECKLIST.md` on Apple Silicon before starting PR-007.
+
+## 2026-07-15 - Phase 0 and Phase 1 published
+
+### Changes
+
+- Created the public repository at `https://github.com/Hshbin/Veyxis` with `main` as the default branch.
+- Published the phase 0 and phase 1 implementation in commit `4e90220`.
+- Tightened repository ignore rules for local credentials, application state, logs, databases, signing keys, backups, and local agent data.
+- Corrected the README to separate implemented phase-one behavior from planned features and unverified macOS acceptance work.
+
+### Verification
+
+- Local frontend typecheck, 7 tests, and production build passed.
+- Local Rust formatting, 51 tests, and Clippy with warnings denied passed.
+- Repository secret, sensitive filename, SQLite header, and component hash scans passed.
+- GitHub Actions run `29351163128` passed both jobs, including macOS Clippy, Rust tests, `aarch64-apple-darwin` target checking, and the Tauri ARM64 debug no-bundle build.
+
+### Remaining target evidence
+
+- Public CI proves the project compiles on macOS ARM64 but does not replace interactive Apple Silicon acceptance.
+- Keychain prompts, account login, native sidecar health, localhost Codex traffic, close-to-tray, quit cleanup, DMG installation, and signing behavior remain unverified on a real user session.
+
+### Exact next action
+
+Run every step in `docs/PHASE1_MACOS_CHECKLIST.md` on an Apple Silicon Mac, record the evidence in the checklist and status ledger, then begin PR-007 only if the checklist passes.

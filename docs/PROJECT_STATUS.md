@@ -1,6 +1,6 @@
 # Project Status
 
-> Last updated: 2026-07-14
+> Last updated: 2026-07-15
 > Current milestone: Phase 1 - CLIProxyAPI MVP target-platform validation
 > Current increment: PR-001 through PR-006 implemented
 
@@ -27,10 +27,11 @@ The source of truth is `AI_CLI_Desktop_完整技术方案.md`. The non-negotiabl
 - [x] Menu bar controls, close-to-tray behavior, explicit quit cleanup.
 - [x] CLIProxyAPI control page and live dashboard state.
 - [x] macOS DMG build gate and target acceptance checklist.
+- [x] Public GitHub repository created at `https://github.com/Hshbin/Veyxis`.
+- [x] GitHub Actions macOS ARM64 compile/test gate passed on run `29351163128`.
 
 ## Current work
 
-- [ ] Run public GitHub Actions macOS compile/test after the initial push.
 - [ ] Run the interactive Apple Silicon checklist: Keychain prompt, account login, localhost Codex call, close-to-tray, quit cleanup, and DMG install.
 - [ ] Record the macOS evidence before beginning PR-007 updates/rollback.
 
@@ -79,6 +80,7 @@ The source of truth is `AI_CLI_Desktop_完整技术方案.md`. The non-negotiabl
 | 2026-07-14 | Desktop | `pnpm tauri build --debug --no-bundle` | Passed on Windows |
 | 2026-07-14 | Desktop | Launch `src-tauri/target/debug/veyxis.exe` | Process remained running after 5-second smoke check |
 | 2026-07-14 | Components | Lock/script/hash/Mach-O validation | Passed for CLIProxyAPI v7.2.74 and Management Center v1.18.3 |
+| 2026-07-15 | GitHub Actions | Run `29351163128` on `Hshbin/Veyxis` | Passed: frontend checks plus macOS Clippy, 51 Rust tests, ARM64 target check, and Tauri debug no-bundle build |
 
 ## Definition of done
 
